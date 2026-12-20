@@ -9,92 +9,267 @@
   h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 2rem; }
   .muted { color: #666; font-size: .9rem; }
   .highlight { background: #f0f7f0; border-left: 4px solid #2e7d32; padding: .75rem 1rem; border-radius: 4px; }
+  .placeholder { background: #fff3cd; padding: 0 .2rem; }
 </style>
 </head>
 <body>
 <h1>Yavno — Privacy Policy</h1>
-<p class="muted">Last updated: December 17, 2026</p>
+<p class="muted">Last updated: December 20, 2026</p>
 
 <h2>English</h2>
 <div class="highlight">
-  <p><strong>Short version: your videos and audio never leave your device. Only anonymous
-  crash reports are sent to Google's Firebase service.</strong></p>
+  <p><strong>Short version: your videos, audio and captions are processed on your device and are
+  never sent to us. We have no servers that receive your content, no accounts, no ads and no
+  analytics. On Android, crash diagnostics go to Google Firebase. Subscriptions are handled by Google
+  Play or the App Store.</strong></p>
 </div>
-<p>Yavno is a video editor that generates captions (subtitles) for your videos. All audio
-processing — including transcription — is performed <strong>on your device</strong> using an
-on-device speech recognition model. Your videos, extracted audio, transcripts, and edits are
-not uploaded to us or to any third-party server. We do not collect, transmit, sell, or share
-any of your content or personal data.</p>
+
+<p>This policy covers the Yavno app for Android and iOS. Yavno is a video editor that creates
+captions (subtitles) for your videos. Yavno is made by
+<span class="placeholder">[FULL LEGAL NAME]</span>, <span class="placeholder">[COUNTRY]</span>
+("we", "us"). You can reach us at the address under Contact.</p>
+
+<h3>Your content stays on your device</h3>
+<p>Speech recognition, language detection, caption editing and video export all run
+<strong>on your device</strong>, using speech recognition models downloaded to your device. Your videos,
+the audio taken from them, your captions and your edits are not uploaded to us or to anyone else.
+We do not collect, sell or share your content.</p>
 
 <h3>What is stored on your device</h3>
 <ul>
-  <li>Your imported videos and extracted audio — in the app's private storage.</li>
-  <li>Generated captions and your edits — in the app's local database.</li>
-  <li>The speech recognition model — downloaded from Google Play once and stored in the app's
-  storage. The download is made to your device by Google Play; the model does not contain any
-  of your data.</li>
+  <li>Copies of videos you import, in the app's private storage. On iOS the app always keeps its
+  own copy; on Android only when it needs one to keep working with the video.</li>
+  <li>Your projects: captions, timing, styles, trims and other edits, in the app's local
+  database.</li>
+  <li>Your brand kits, recent caption styles and your chosen caption language.</li>
+  <li>Temporary files in the app's cache: audio, partly finished captions (so an interrupted
+  run can resume) and export files.</li>
+  <li>If you use Yavno Pro: your subscription status (whether Pro is active, when a free trial
+  ends, whether it renews and, on Android, Google Play's purchase token), so that Pro also works
+  offline.</li>
+  <li>The speech recognition models (see below). They contain none of your data.</li>
+</ul>
+<p>Videos you export are saved where you choose: to your gallery or Photos, or to the app you
+share them with.</p>
+
+<h3>Speech model downloads</h3>
+<p>The models are downloaded the first time they are needed, and can be large.</p>
+<ul>
+  <li><strong>Android:</strong> Google Play delivers them to your device. The download is handled
+  by Google Play under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+  <li><strong>iOS:</strong> the app downloads them over HTTPS from a server hosted for us by
+  <span class="placeholder">[MODEL HOSTING PROVIDER]</span>. The request contains no content of
+  yours. Like any web server, it receives the technical details needed to deliver a file, such as
+  your IP address. <span class="placeholder">[MODEL HOST LOGS: whether the host keeps request
+  logs, and for how long]</span></li>
 </ul>
 
-<h3>What we collect</h3>
-<p>Only crash reports. The app uses <strong>Google Firebase Crashlytics</strong>: when the app
-crashes or hits a fatal error, Google Firebase receives a crash report containing the stack
-trace, device model, Android OS version, and a random, non-personal installation identifier.
-This data is used solely to diagnose and fix crashes and is handled by Google under
-<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
-<p>Nothing else. Your imported videos, extracted audio, transcripts, and edits never leave
-your device. The app has no analytics, no tracking, and no advertising identifiers, and no
-network access to our infrastructure. The only other network traffic is the one-time model
-download from Google Play, which does not contain any of your data.</p>
+<h3>Crash reports</h3>
+<p><strong>Android:</strong> the app uses <strong>Google Firebase Crashlytics</strong>. When the
+app crashes or hits a fatal error, Google Firebase receives a crash report with the error's stack
+trace, the device model, the Android version, the app version, similar technical details about
+the device's state, and a random installation identifier that is not linked to your name or
+accounts. Crashlytics also sends Google a small session record (app version, device type and
+the same installation identifier) when the app starts, so that crashes can be counted per
+session. We use this data only to find and fix crashes. Google handles it under
+<a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. Crash reports contain
+no videos, audio or captions.</p>
+<p><strong>iOS:</strong> the app has no crash reporting of its own. If you turned on
+"Share With App Developers" in your iPhone's or iPad's Analytics settings, Apple may share crash
+and usage diagnostics with us. You can turn this off in Settings.</p>
+
+<h3>Yavno Pro subscriptions</h3>
+<p>Yavno Pro is an optional subscription, bought through Google Play on Android or the App Store
+on iOS. Google or Apple handles your payment under its own privacy policy. We never see your
+payment details. The app receives the purchase details it needs from the store (whether Pro is
+active, when a free trial ends and whether it renews), checks them on your device and keeps them
+on your device. Nothing about your purchase is sent to us.</p>
+<p><strong>Trial reminder.</strong> If you start a free trial and allow notifications, the app
+schedules a reminder on your device that appears one day before the trial ends. It is a local
+notification: nothing is sent to us or to a notification server.</p>
+
+<h3>Backups</h3>
+<p>Your device's own backup may include Yavno's data. We cannot read these backups.</p>
+<ul>
+  <li><strong>Android:</strong> if Android backup is on, Android may back up the app's database
+  (your projects and captions) and its settings, including the Pro status above, to your Google
+  account. Imported videos and speech models are not backed up.</li>
+  <li><strong>iOS:</strong> if you use iCloud Backup or back up your device to a computer, the
+  backup may include your projects, captions, settings (including the Pro status above) and the
+  app's copies of imported videos. Speech models are not backed up.</li>
+</ul>
+<p>You can turn backups off in your device settings.</p>
 
 <h3>Permissions</h3>
-<p>The app requests access only to media files you explicitly select for import and to show a
-notification while transcription is running.</p>
+<ul>
+  <li><strong>Videos:</strong> you choose videos in the system picker, and the app can only open
+  the videos you pick. It does not ask for access to your whole library.</li>
+  <li><strong>Save to Photos (iOS):</strong> lets the app add exported videos to your photo
+  library. It does not let the app read your library.</li>
+  <li><strong>Notifications:</strong> used for the trial reminder and, on Android, for the
+  notification shown while captions are being created or a video is being exported. You can
+  say no, and the app still works.</li>
+  <li><strong>Background work:</strong> lets the app finish creating captions or exporting a video
+  when you switch to another app. On Android this shows an ongoing notification.</li>
+  <li><strong>Internet (Android):</strong> used only for Google Play (model downloads and
+  subscriptions) and crash reports.</li>
+</ul>
+<p>The app has no analytics, no advertising, no advertising identifiers, no tracking across apps
+and no user accounts.</p>
 
-<h3>Data deletion</h3>
-<p>The "Delete all data" option in the app permanently removes all locally stored projects,
-media, models, and settings. Uninstalling the app removes everything else.</p>
+<h3>Deleting your data</h3>
+<p>Deleting a project in the app removes its captions and settings, the app's copy of its video
+and any saved transcription progress. Your original video and the videos you exported are not
+deleted.</p>
+<p>To remove everything Yavno keeps on your device (all projects, brand kits, caption-style and
+language settings, downloaded speech models and the Pro status), uninstall the app.
+Uninstalling does not delete:</p>
+<ul>
+  <li>your original videos or the videos you exported;</li>
+  <li>backups your device already made (see Backups);</li>
+  <li>crash reports already sent to Google, which Google keeps for a limited time;</li>
+  <li>your subscription. Cancel it in Google Play or in your App Store settings.</li>
+</ul>
+
+<h3>Your rights</h3>
+<p>We do not hold personal data about you on any server of ours, so in most cases there is
+nothing for us to show, correct or delete. Crash reports are held by Google, and purchases by
+Google or Apple. If you have a question or a request about your data, contact us.</p>
+
+<h3>Changes to this policy</h3>
+<p>If the app starts handling data differently, we will update this page and the date at the
+top.</p>
 
 <h3>Contact</h3>
 <p>Questions about this policy: <a href="mailto:alexanderivanets.work@gmail.com">alexanderivanets.work@gmail.com</a></p>
 
 <h2>Українською</h2>
 <div class="highlight">
-  <p><strong>Коротко: ваші відео й аудіо ніколи не залишають ваш пристрій. До сервісу Google
-  Firebase надсилаються лише анонімні звіти про збої.</strong></p>
+  <p><strong>Коротко: ваші відео, аудіо й субтитри обробляються на вашому пристрої й ніколи не
+  надсилаються нам. У нас немає серверів, які отримують ваш вміст, немає акаунтів, реклами й
+  аналітики. На Android діагностика збоїв надходить до Google Firebase. Підписки обслуговують
+  Google Play або App Store.</strong></p>
 </div>
-<p>Yavno — це відеоредактор, який створює субтитри для ваших відео. Уся обробка аудіо,
-включно з транскрипцією, виконується <strong>на вашому пристрої</strong> за допомогою
-моделі розпізнавання мовлення. Ваші відео, витягнуте аудіо, транскрипції та редагування не
-завантажуються ні до нас, ні на жодні сторонні сервери. Ми не збираємо, не передаємо і не
-продаємо жодних ваших даних.</p>
+
+<p>Ця політика стосується застосунку Yavno для Android та iOS. Yavno — відеоредактор, який
+створює субтитри до ваших відео. Розробник Yavno —
+<span class="placeholder">[ПОВНЕ ЮРИДИЧНЕ ІМ'Я]</span>,
+<span class="placeholder">[КРАЇНА]</span> («ми»). Зв'язатися з нами можна за адресою з розділу
+«Контакт».</p>
+
+<h3>Ваш вміст залишається на пристрої</h3>
+<p>Розпізнавання мовлення, визначення мови, редагування субтитрів і експорт відео відбуваються
+<strong>на вашому пристрої</strong> за допомогою моделей розпізнавання мовлення, завантажених на
+ваш пристрій. Ваші відео, аудіо з них, субтитри й редагування не завантажуються ні до нас, ні
+до будь-кого іншого. Ми не збираємо, не продаємо і не передаємо ваш вміст.</p>
 
 <h3>Що зберігається на вашому пристрої</h3>
 <ul>
-  <li>Імпортовані відео та витягнуте аудіо — у приватному сховищі застосунку.</li>
-  <li>Створені субтитри й ваші редагування — у локальній базі даних застосунку.</li>
-  <li>Модель розпізнавання мовлення — одноразово завантажується з Google Play і зберігається
-  у сховищі застосунку. Завантаження виконує Google Play; модель не містить ваших даних.</li>
+  <li>Копії імпортованих відео — у приватному сховищі застосунку. На iOS застосунок завжди
+  зберігає власну копію, на Android — лише коли вона потрібна, щоб і далі працювати з відео.</li>
+  <li>Ваші проєкти: субтитри, таймінг, стилі, обрізка та інші зміни — у локальній базі даних
+  застосунку.</li>
+  <li>Ваші бренд-кіти, нещодавні стилі субтитрів і обрана мова субтитрів.</li>
+  <li>Тимчасові файли в кеші застосунку: аудіо, частково готові субтитри (щоб перерваний процес
+  міг продовжитися) і файли експорту.</li>
+  <li>Якщо ви користуєтеся Yavno Pro: стан підписки (чи активний Pro, коли закінчується
+  безкоштовний пробний період, чи вона поновлюється, а на Android — токен покупки Google Play),
+  щоб Pro працював і без інтернету.</li>
+  <li>Моделі розпізнавання мовлення (див. нижче). Вони не містять ваших даних.</li>
+</ul>
+<p>Експортовані відео зберігаються туди, куди ви оберете: у галерею чи «Фото» або в застосунок,
+у який ви ними ділитеся.</p>
+
+<h3>Завантаження моделей мовлення</h3>
+<p>Моделі завантажуються, коли вперше знадобляться, і можуть бути великими.</p>
+<ul>
+  <li><strong>Android:</strong> їх доставляє на пристрій Google Play. Завантаження обробляє
+  Google Play відповідно до <a href="https://policies.google.com/privacy">Політики
+  конфіденційності Google</a>.</li>
+  <li><strong>iOS:</strong> застосунок завантажує їх через HTTPS із сервера, який для нас
+  розміщує <span class="placeholder">[ХОСТИНГ-ПРОВАЙДЕР МОДЕЛЕЙ]</span>. Запит не містить вашого
+  вмісту. Як і будь-який вебсервер, він отримує технічні дані, потрібні для передачі файлу,
+  наприклад вашу IP-адресу. <span class="placeholder">[ЖУРНАЛИ ХОСТИНГУ: чи зберігає хостинг
+  журнали запитів і як довго]</span></li>
 </ul>
 
-<h3>Що ми збираємо</h3>
-<p>Лише звіти про збої. Застосунок використовує <strong>Google Firebase Crashlytics</strong>:
-коли застосунок аварійно завершується, сервіс Google Firebase отримує звіт із трасуванням
-стеку, моделлю пристрою, версією Android та випадковим неперсональним ідентифікатором
-встановлення. Ці дані використовуються виключно для діагностики й виправлення збоїв та
-обробляються Google за <a href="https://policies.google.com/privacy">Політикою
-конфіденційності Google</a>.</p>
-<p>Більше нічого. Імпортовані відео, витягнуте аудіо, транскрипції та ваші редагування ніколи
-не залишають ваш пристрій. У застосунку немає аналітики, трекінгу та рекламних
-ідентифікаторів, а також мережевого доступу до нашої інфраструктури. Єдиний інший мережевий
-трафік — разове завантаження моделі з Google Play, яке не містить жодних ваших даних.</p>
+<h3>Звіти про збої</h3>
+<p><strong>Android:</strong> застосунок використовує <strong>Google Firebase Crashlytics</strong>.
+Коли застосунок аварійно завершується або натрапляє на критичну помилку, Google Firebase отримує
+звіт із трасуванням стеку помилки, моделлю пристрою, версією Android, версією застосунку,
+схожими технічними даними про стан пристрою та випадковим ідентифікатором встановлення, не
+пов'язаним із вашим ім'ям чи акаунтами. Під час запуску застосунку Crashlytics також
+надсилає Google невеликий запис про сеанс (версія застосунку, тип пристрою й той самий
+ідентифікатор встановлення), щоб рахувати збої за сеансами. Ми використовуємо ці дані лише для
+пошуку й виправлення збоїв. Google обробляє їх відповідно до
+<a href="https://policies.google.com/privacy">Політики конфіденційності Google</a>. Звіти про
+збої не містять відео, аудіо чи субтитрів.</p>
+<p><strong>iOS:</strong> власних звітів про збої в застосунку немає. Якщо в налаштуваннях
+аналітики iPhone чи iPad увімкнено надсилання даних розробникам програм (Share With App
+Developers), Apple може передавати нам діагностику збоїв і використання. Це можна вимкнути в
+Параметрах.</p>
+
+<h3>Підписка Yavno Pro</h3>
+<p>Yavno Pro — необов'язкова підписка, яку купують через Google Play на Android або App Store на
+iOS. Оплату обробляє Google або Apple відповідно до власної політики конфіденційності. Ми ніколи
+не бачимо ваших платіжних даних. Застосунок отримує від магазину лише потрібні дані про покупку
+(чи активний Pro, коли закінчується пробний період і чи поновлюється підписка), перевіряє їх
+на пристрої та зберігає на пристрої. Нічого про вашу покупку нам не надсилається.</p>
+<p><strong>Нагадування про пробний період.</strong> Якщо ви почали безкоштовний пробний період і
+дозволили сповіщення, застосунок планує на пристрої нагадування, яке з'явиться за день до кінця
+пробного періоду. Це локальне сповіщення: нічого не надсилається ні нам, ні серверу сповіщень.</p>
+
+<h3>Резервні копії</h3>
+<p>Резервна копія вашого пристрою може містити дані Yavno. Ми не маємо доступу до цих копій.</p>
+<ul>
+  <li><strong>Android:</strong> якщо резервне копіювання Android увімкнене, Android може копіювати
+  базу даних застосунку (ваші проєкти й субтитри) та його налаштування, зокрема стан Pro, у ваш
+  акаунт Google. Імпортовані відео й моделі мовлення не копіюються.</li>
+  <li><strong>iOS:</strong> якщо ви користуєтеся резервним копіюванням iCloud або копіюєте
+  пристрій на комп'ютер, копія може містити ваші проєкти, субтитри, налаштування (зокрема стан
+  Pro) і копії імпортованих відео, які зберігає застосунок. Моделі мовлення не копіюються.</li>
+</ul>
+<p>Резервне копіювання можна вимкнути в налаштуваннях пристрою.</p>
 
 <h3>Дозволи</h3>
-<p>Застосунок використовує доступ лише до медіафайлів, які ви свідомо обираєте для імпорту, та
-показує повідомлення під час транскрипції.</p>
+<ul>
+  <li><strong>Відео:</strong> ви обираєте відео в системному вікні вибору, і застосунок може
+  відкрити лише обрані відео. Доступу до всієї бібліотеки він не просить.</li>
+  <li><strong>Збереження у «Фото» (iOS):</strong> дозволяє застосунку додавати експортовані
+  відео до вашої медіатеки. Читати медіатеку застосунок при цьому не може.</li>
+  <li><strong>Сповіщення:</strong> для нагадування про пробний період, а на Android ще й для
+  сповіщення, поки створюються субтитри або експортується відео. Можна відмовити, і застосунок
+  працюватиме далі.</li>
+  <li><strong>Робота у фоні:</strong> дає застосунку завершити створення субтитрів або експорт
+  відео, коли ви переходите в інший застосунок. На Android при цьому видно постійне
+  сповіщення.</li>
+  <li><strong>Інтернет (Android):</strong> лише для Google Play (завантаження моделей і
+  підписки) та звітів про збої.</li>
+</ul>
+<p>У застосунку немає аналітики, реклами, рекламних ідентифікаторів, відстеження між
+застосунками й акаунтів користувачів.</p>
 
 <h3>Видалення даних</h3>
-<p>Опція «Видалити всі дані» в застосунку остаточно видаляє всі локальні проєкти, медіа, моделі та
-налаштування. Видалення застосунку прибирає все інше.</p>
+<p>Видалення проєкту в застосунку прибирає його субтитри й налаштування, копію його відео в
+застосунку та збережений прогрес розпізнавання. Ваше оригінальне відео й експортовані відео не
+видаляються.</p>
+<p>Щоб прибрати все, що Yavno зберігає на пристрої (усі проєкти, бренд-кіти, налаштування стилів
+і мови субтитрів, завантажені моделі мовлення та стан Pro), видаліть застосунок. Видалення
+застосунку не видаляє:</p>
+<ul>
+  <li>ваші оригінальні та експортовані відео;</li>
+  <li>резервні копії, які пристрій уже зробив (див. «Резервні копії»);</li>
+  <li>звіти про збої, вже надіслані до Google, які Google зберігає обмежений час;</li>
+  <li>вашу підписку. Скасуйте її в Google Play або в налаштуваннях App Store.</li>
+</ul>
+
+<h3>Ваші права</h3>
+<p>Ми не зберігаємо ваших персональних даних на жодному власному сервері, тож здебільшого нам
+немає чого показувати, виправляти чи видаляти. Звіти про збої зберігає Google, а дані покупок — Google
+або Apple. Якщо у вас є питання чи запит щодо ваших даних, напишіть нам.</p>
+
+<h3>Зміни цієї політики</h3>
+<p>Якщо застосунок почне обробляти дані інакше, ми оновимо цю сторінку та дату вгорі.</p>
 
 <h3>Контакт</h3>
 <p>Питання щодо політики: <a href="mailto:alexanderivanets.work@gmail.com">alexanderivanets.work@gmail.com</a></p>
